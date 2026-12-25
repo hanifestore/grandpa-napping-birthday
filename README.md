@@ -29,11 +29,12 @@ on).
 
 ## How it is written
 
-`main.py` uses only the Python standard library. The picture is
-embedded as base85 text; the program decodes it, checks it
-against the gate (whole JPEG, exactly 1024x1024, at most 1 MiB)
-and writes it to `/output/entry.png`. No packages, no network,
-no external assets, fully deterministic.
+`main.py` uses only the Python standard library. The picture
+ships in this repository as `entry.jpg` (1024x1024 JPEG); the
+program reads it, checks it against the gate (whole JPEG,
+exactly 1024x1024, at most 1 MiB, expected digest) and writes
+it to `/output/entry.png`. No packages, no network, fully
+deterministic.
 
 ## Run
 
